@@ -17,4 +17,7 @@ Now you will see something like this. Copy the entire data set by pressing CRTL+
 
 ![data screeshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/data.PNG)
 
-3.Now open a blank notepad and paste the contents. Save it as "wisconsin_breast_cancer.csv" in the same directory as the ipython notebook we just downloaded. 
+3.Now open a blank notepad and paste the contents. Save it as "wisconsin_breast_cancer.csv" in the same directory as the ipython notebook we just downloaded. When you save the notebook, change save as option to "All Files" and change encoding to UTF-8. 
+
+![saving screenshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/saving.PNG)
+
