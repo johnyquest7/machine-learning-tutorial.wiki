@@ -1,0 +1,11 @@
+This section shows you how to download the jupyter notebook for this tutorial and run it on your computer. 
+
+[Click here](http://nbviewer.jupyter.org/github/johnyquest7/machine-learning-tutorial/blob/master/Breast_cancer_predict_logist_python3.ipynb) to go the ipython notebook. On the top right hand corner you will see a download button, click it to download the notebook. 
+
+![Downloading ipython notebook screenshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/download%20ipython%20notebook.PNG)
+
+[Now click here](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wisconsin_breast_cancer.csv) to go to page where our data is. 
+
+Click on the Raw button
+
+![Raw button screenshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/click%20raw.PNG)
