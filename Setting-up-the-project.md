@@ -26,5 +26,5 @@ Save it as "wisconsin_breast_cancer.csv" in the same directory as the ipython no
 
 ![jupyteer load screenshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/jupyter%20running.PNG)   
 
-## 5. From the drop down menu on the top click "cell" and then run all. Viola you just successfully ran your first machine learning algorithm in Python. It may take a few seconds to run the whole file. 
+## 5. From the drop down menu on the top click "cell" and then "run all". Viola you just successfully ran your first machine learning algorithm in Python. It may take a few seconds to run the whole file. 
 
