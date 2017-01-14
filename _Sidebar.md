@@ -1,1 +1,1 @@
-[Introduction](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Introduction)
+[Installing software](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Installing-required-software)
