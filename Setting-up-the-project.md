@@ -1,11 +1,20 @@
 This section shows you how to download the jupyter notebook for this tutorial and run it on your computer. 
 
-[Click here](http://nbviewer.jupyter.org/github/johnyquest7/machine-learning-tutorial/blob/master/Breast_cancer_predict_logist_python3.ipynb) to go the ipython notebook. On the top right hand corner you will see a download button, click it to download the notebook. 
+## 1. [Click here](http://nbviewer.jupyter.org/github/johnyquest7/machine-learning-tutorial/blob/master/Breast_cancer_predict_logist_python3.ipynb) to go the ipython notebook. On the top right hand corner you will see a download button, click it to download the notebook.   
 
-![Downloading ipython notebook screenshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/download%20ipython%20notebook.PNG)
 
-[Now click here](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wisconsin_breast_cancer.csv) to go to page where our data is. 
+![Downloading ipython notebook screenshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/download%20ipython%20notebook.PNG)  
+
+
+## 2.[Now click here](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wisconsin_breast_cancer.csv) to go to the page where our data is stored  
+
 
 Click on the Raw button
 
-![Raw button screenshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/click%20raw.PNG)
+![Raw button screenshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/click%20raw.PNG)  
+
+Now you will see something like this. Copy the entire data set by pressing CRTL+A (select all) , followed by CTRL+C (copy).  
+
+![data screeshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/data.PNG)
+
+3.Now open a blank notepad and paste the contents. Save it as "wisconsin_breast_cancer.csv" in the same directory as the ipython notebook we just downloaded. 
