@@ -47,6 +47,14 @@ logreg = LogisticRegression()
 logreg.fit(x_train,y_train) `    
 
 Next we import logistic regression model from Sklearn. Then we assign LogisticRegression() function to the model variable logreg. 
-After this we train the model logreg using the fit function. Our model is trained and we can use it to predict cancer.    
+After this we train the model logreg using the fit function. Our model is trained and we can use it to predict cancer.  
+
+`y_pred_class=logreg.predict(x_test)`     
+We use our model 'logreg''s 'predict' function to make predictions based on x_test and store it to the y_pred_class.   
+
+`from sklearn import metrics
+print (metrics.accuracy_score(y_test, y_pred_class))`   
+metrics.accuracy_score function is used to predict the accuracy of or model. This function takes two parameters y_test (real cancer occurrence) and y_pred_class (predict cancer occurrence) to calculate the accuracy.    
+
 
 
