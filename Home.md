@@ -9,7 +9,7 @@ You can access them through the sidebar (on the right side of the screen)
 
 ### [Setting up the project](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Setting-up-the-project)
 
-### Know your data 
+### [Know your data](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Know-your-data) 
 
 ### Code walk-through 
 
