@@ -9,6 +9,8 @@ You can access them through the sidebar (on the right side of the screen)
 
 ### Setting up the project 
 
+### Know your data 
+
 ### Code walk-through 
 
 ### Further steps
