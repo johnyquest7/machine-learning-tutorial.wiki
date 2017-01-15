@@ -14,7 +14,7 @@ You can access them through the sidebar (on the right side of the screen)
 
 ### [Know your data](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Know-your-data) 
 
-### Code walk-through 
+### [Code walk-through](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Code-walkthrough) 
 
 ### Further steps
 
