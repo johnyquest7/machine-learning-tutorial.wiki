@@ -16,7 +16,7 @@ You can access them through the sidebar (on the right side of the screen)
 
 ### [Code walk-through](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Code-walkthrough) 
 
-### Further steps
+### [Further steps](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Further-steps)
 
 
 
