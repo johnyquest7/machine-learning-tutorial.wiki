@@ -22,7 +22,7 @@ We want to make sure that there are no missing values. 'isnull()' will return th
 `data=data.dropna(how='any')`
 Drops any rows that has missing values.  
 
-Next we have to divide the data set into x and y. x will contain features that we will use to predict cancer. This x will contain the all columns of the dataframe variable 'data' except 'id' and 'class'.    
+Next we have to divide the data set into x and y. x will contain features that we will use to predict cancer. x will contain the all columns of the dataframe variable 'data' except 'id' and 'class'.    
 y will contain the data from the column 'class'. 'class' has two values 1= cancer and 0=no cancer.  This whole operation is done by the following two lines of code.   
 `x=data[['thickness','size','shape','adhesion','single','nuclei','chromatin','nucleoli','mitosis']]`   
 `y=data['class']`
