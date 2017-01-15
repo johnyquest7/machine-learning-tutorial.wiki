@@ -1,6 +1,6 @@
 ## Aim
 
-This project will teach you to use machine learning algorithm to predict the occurrence of breast cancer from the Wisconsin breast cancer data set. 
+This project will teach you to use machine learning algorithm (logistic regression) to predict the occurrence of breast cancer from the Wisconsin breast cancer data set. 
 
 This wiki is divided into different sections. 
 You can access them through the sidebar (on the right side of the screen) 
