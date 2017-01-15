@@ -4,4 +4,6 @@
 
 ![data screenshot](https://github.com/johnyquest7/machine-learning-tutorial/blob/master/wiki_resources/click%20raw.PNG)
 
-As you can see there are 11 rows. 
+As you can see there are 11 rows. The first row is the unique id number. 
+Rest of them are specific microscopic features of breast tissue - clump thickness, uniformity of cell size, uniformity of cell shape, marginal adhesion, single epithelial cell size, bare nuclei, bland chromatin, normal nuceloli, mitosis. 
+the last row denotes whether it was cancer (1) or not (0). 
