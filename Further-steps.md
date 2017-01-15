@@ -7,3 +7,5 @@ XGBoost algorithm [click here](https://github.com/johnyquest7/predict-cancer-XGB
 
 Neural Networks [click here](https://github.com/johnyquest7/predict-cancer-neural-networks)   
 
+![Metrics](https://github.com/johnyquest7/Predict-Breast-Cancer-Logistic_Regression/blob/master/algorithm%20metrics.jpg)
+
