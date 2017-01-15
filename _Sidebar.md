@@ -2,4 +2,5 @@
 [Installing software](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Installing-required-software)   
 [Setting up the project](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Setting-up-the-project)   
 [Know your data](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Know-your-data)   
-[Code walk-through](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Code-walkthrough)
+[Code walk-through](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Code-walkthrough)   
+[Further steps](https://github.com/johnyquest7/machine-learning-tutorial/wiki/Further-steps)
