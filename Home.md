@@ -3,7 +3,7 @@
 This project will teach you to use machine learning algorithm (logistic regression) to predict the occurrence of cancer. 
    
 
-The goal is to predict breast cancer based on a set of microscopic features of breast tissue (clump thickness, uniformity of cell size, uniformity of cell shape, marginal adhesion, single epithelial cell size, bare nuclei, bland chromatin, normal nuceloli, mitosis).
+The goal is to predict breast cancer based on a set of microscopic features of breast tissue available from Wisconsin breast cancer database. 
 
 This wiki is divided into different sections. 
 You can access them through the sidebar (on the right side of the screen) 
